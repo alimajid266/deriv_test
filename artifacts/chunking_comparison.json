@@ -1,0 +1,25 @@
+{
+  "sentence_chunking": {
+    "description": "Each sentence is one chunk. Very granular and precise.",
+    "total_chunks": 19,
+    "eval_summary": {
+      "top3_hit_rate": 1.0,
+      "total_queries": 5,
+      "hits": 5,
+      "partial_hits": 0,
+      "misses": 0
+    }
+  },
+  "paragraph_chunking": {
+    "description": "Groups of sentences per paragraph. More context per chunk.",
+    "total_chunks": 4,
+    "eval_summary": {
+      "top3_hit_rate": 1.0,
+      "total_queries": 5,
+      "hits": 5,
+      "partial_hits": 0,
+      "misses": 0
+    }
+  },
+  "tradeoff": "Sentence chunking is more precise for short factual queries because each chunk contains exactly one fact, giving clean TF-IDF scores. Paragraph chunking preserves more context but relevance scores get diluted when a paragraph mixes relevant and irrelevant sentences."
+}

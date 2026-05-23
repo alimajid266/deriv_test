@@ -1,0 +1,137 @@
+[
+  {
+    "query_id": "Q1",
+    "question": "I requested a bank withdrawal yesterday. How long can it take after approval?",
+    "top_k": [
+      {
+        "rank": 1,
+        "chunk_id": "cash_withdrawal_processing\u00a7chunk_2",
+        "doc_title": "Cash withdrawal processing",
+        "score": 0.359639,
+        "chunk_text": "Bank withdrawals may take 1 to 3 business days after approval."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "document_verification_requirements\u00a7chunk_4",
+        "doc_title": "Document verification requirements",
+        "score": 0.183508,
+        "chunk_text": "Bank statements older than 3 months are not accepted."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "cash_withdrawal_processing\u00a7chunk_3",
+        "doc_title": "Cash withdrawal processing",
+        "score": 0.157096,
+        "chunk_text": "E-wallet withdrawals are typically processed within 4 hours after approval."
+      }
+    ]
+  },
+  {
+    "query_id": "Q2",
+    "question": "My reset link is not working after an hour. Is that expected?",
+    "top_k": [
+      {
+        "rank": 1,
+        "chunk_id": "password_reset_and_account_recovery\u00a7chunk_2",
+        "doc_title": "Password reset and account recovery",
+        "score": 0.269049,
+        "chunk_text": "Reset links expire after 30 minutes."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "password_reset_and_account_recovery\u00a7chunk_1",
+        "doc_title": "Password reset and account recovery",
+        "score": 0.212392,
+        "chunk_text": "If a user forgets their password, they can request a reset email from the login page."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "password_reset_and_account_recovery\u00a7chunk_5",
+        "doc_title": "Password reset and account recovery",
+        "score": 0.203011,
+        "chunk_text": "If backup codes are unavailable, the user must complete identity verification before 2FA can be reset."
+      }
+    ]
+  },
+  {
+    "query_id": "Q3",
+    "question": "Can support tell me what my password currently is?",
+    "top_k": [
+      {
+        "rank": 1,
+        "chunk_id": "password_reset_and_account_recovery\u00a7chunk_1",
+        "doc_title": "Password reset and account recovery",
+        "score": 0.190077,
+        "chunk_text": "If a user forgets their password, they can request a reset email from the login page."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "password_reset_and_account_recovery\u00a7chunk_3",
+        "doc_title": "Password reset and account recovery",
+        "score": 0.186046,
+        "chunk_text": "For security reasons, support agents cannot see or manually reveal user passwords."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "demo_account_behaviour\u00a7chunk_4",
+        "doc_title": "Demo account behaviour",
+        "score": 0.0,
+        "chunk_text": "Users should switch to a real account to trade with real funds."
+      }
+    ]
+  },
+  {
+    "query_id": "Q4",
+    "question": "Will a utility bill from 8 months ago work for proof of address?",
+    "top_k": [
+      {
+        "rank": 1,
+        "chunk_id": "document_verification_requirements\u00a7chunk_2",
+        "doc_title": "Document verification requirements",
+        "score": 0.473132,
+        "chunk_text": "Proof of address documents must show the user's full name, address, and issue date."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "document_verification_requirements\u00a7chunk_3",
+        "doc_title": "Document verification requirements",
+        "score": 0.296487,
+        "chunk_text": "Utility bills older than 6 months are not accepted."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "document_verification_requirements\u00a7chunk_4",
+        "doc_title": "Document verification requirements",
+        "score": 0.130872,
+        "chunk_text": "Bank statements older than 3 months are not accepted."
+      }
+    ]
+  },
+  {
+    "query_id": "Q5",
+    "question": "Can I withdraw profit made on a demo account?",
+    "top_k": [
+      {
+        "rank": 1,
+        "chunk_id": "demo_account_behaviour\u00a7chunk_3",
+        "doc_title": "Demo account behaviour",
+        "score": 0.508491,
+        "chunk_text": "Demo profit cannot be withdrawn."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "demo_account_behaviour\u00a7chunk_4",
+        "doc_title": "Demo account behaviour",
+        "score": 0.131993,
+        "chunk_text": "Users should switch to a real account to trade with real funds."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "cash_withdrawal_processing\u00a7chunk_4",
+        "doc_title": "Cash withdrawal processing",
+        "score": 0.119275,
+        "chunk_text": "If an account is under compliance review, withdrawals remain pending until the review is completed."
+      }
+    ]
+  }
+]

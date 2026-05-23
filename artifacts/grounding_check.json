@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "Q1",
+    "answer_label": "insufficient_context",
+    "all_citations_valid": true,
+    "citation_checks": []
+  },
+  {
+    "query_id": "Q2",
+    "answer_label": "insufficient_context",
+    "all_citations_valid": true,
+    "citation_checks": []
+  },
+  {
+    "query_id": "Q3",
+    "answer_label": "insufficient_context",
+    "all_citations_valid": true,
+    "citation_checks": []
+  },
+  {
+    "query_id": "Q4",
+    "answer_label": "insufficient_context",
+    "all_citations_valid": true,
+    "citation_checks": []
+  },
+  {
+    "query_id": "Q5",
+    "answer_label": "insufficient_context",
+    "all_citations_valid": true,
+    "citation_checks": []
+  }
+]
